@@ -1,7 +1,7 @@
 # Bài làm Applied AI
 
-Họ tên: <Điền họ tên của bạn>
-Mã sinh viên: <Điền mã sinh viên>
+Họ tên: Hoàng Nguyên Đức
+Mã sinh viên: 100859
 Lớp: HN-KS24-CNTT3
 Repository: https://github.com/Hoangnguyenduc10-06-2006/HN-KS24-CNTT3_AppliedAI_DanhGiaNangLuc
 Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Antigravity (Google Gemini)
